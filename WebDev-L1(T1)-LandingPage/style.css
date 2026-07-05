@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+/* Navbar */
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    z-index:1000;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    letter-spacing:4px;
+    color:#c96b9c;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.shop-btn{
+    padding:12px 25px;
+    border:none;
+    background:#c96b9c;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.shop-btn:hover{
+    background:#b25587;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    background:linear-gradient(
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.3)
+    ),
+    url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding-left:10%;
+}
+
+.hero-content{
+    width:600px;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.hero-content button{
+    padding:15px 35px;
+    border:none;
+    background:#c96b9c;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+/* Products */
+
+.products{
+    padding:100px 10%;
+}
+
+.products h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+/* About */
+
+.about{
+    background:#fff4f8;
+    padding:100px 15%;
+    text-align:center;
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Newsletter */
+
+.newsletter{
+    text-align:center;
+    padding:100px 10%;
+}
+
+.newsletter h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.newsletter p{
+    margin-bottom:30px;
+}
+
+.subscribe-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.subscribe-box input{
+    width:400px;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:30px;
+}
+
+.subscribe-box button{
+    padding:15px 30px;
+    background:#c96b9c;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.socials{
+    margin:20px 0;
+}
+
+.socials i{
+    margin:0 10px;
+    font-size:22px;
+    cursor:pointer;
+}
